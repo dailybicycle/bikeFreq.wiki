@@ -21,4 +21,4 @@ The [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) was 
 
 **LED Library**
 
-The [Adafruit Neopixel](https://github.com/adafruit/Adafruit_NeoPixel) was used to configure the LED alert system
+The [Adafruit Neopixel Library](https://github.com/adafruit/Adafruit_NeoPixel) was used to configure the LED alert system
