@@ -10,6 +10,8 @@ The Dragino LoRa shield is shipped with an external antenna. This antenna was us
 
 **LED Hardware**
 
+The leds used are the [Adafruit Flora Neopixels](https://www.adafruit.com/product/1260).
+
 ***
 
 ### Libraries
@@ -18,4 +20,5 @@ The Dragino LoRa shield is shipped with an external antenna. This antenna was us
 The [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) was used to configure the LoRa shields as servers and clients.
 
 **LED Library**
+
 The [Adafruit Neopixel](https://github.com/adafruit/Adafruit_NeoPixel) was used to configure the LED alert system
