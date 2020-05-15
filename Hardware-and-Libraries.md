@@ -8,6 +8,8 @@ The Dragino LoRa shield is shipped with an external antenna. This antenna was us
 *    [Linx HDP Series Antenna](https://github.com/dailybicycle/diy_intranet/blob/master/images/ant-8_9-hdp-ccc-1316698.pdf)
 *    [Linx OC Series Antenna](https://github.com/dailybicycle/diy_intranet/blob/master/images/ant-916-oc-lg-ccc-1659418.pdf)
 
+**Bicycle Setup**
+
 **LED Hardware**
 
 The leds used are the [Adafruit Flora Neopixels](https://www.adafruit.com/product/1260).
