@@ -33,4 +33,6 @@ LoRa can transmit text, albeit at slow speeds and in very small quantities. A lo
 ### Transit Alerts 
 A LoRa module's small form factor and low energy usage means that a network node could be placed in a remote location with minimal maintenance. Power could be provided via batteries and/or a small solar panel. 
 
-This system could be mounted on local transit systems, such as above-ground trains and buses. The LoRa module could transmit information within a radius determined by the travel of a train or bus through the city.
+This system could be mounted on local transit systems, such as above-ground trains and buses. The LoRa module could transmit information within a radius determined by the travel of a train or bus through the city. 
+
+Transit nodes could be shared by many people, or individuals could plant devices to create a custom urban feed.
