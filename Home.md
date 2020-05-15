@@ -1,3 +1,8 @@
 Welcome to the diy_intranet wiki!
 
-Here's where to explain what wiki is for and how to use it.
+This wiki contains documentation for the diy_intranet project. Each page will lead you to documentation describing various components of the process, including:
+
+*    Field Testing  
+*    Use Cases  
+*
+
