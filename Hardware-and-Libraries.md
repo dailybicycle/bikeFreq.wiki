@@ -1,18 +1,15 @@
 ### Hardware
 
-**Radio Hardware**
-
-This project utilizes a hardware module composed of a [Dragino LoRa Shield](https://www.dragino.com/products/module/item/102-lora-shield.html) mounted on an [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3).
+This project utilizes a hardware module composed of a [Dragino LoRa Shield](https://www.dragino.com/products/module/item/102-lora-shield.html) mounted on an [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3), mounted on a [bicycle](https://en.wikipedia.org/wiki/Bicycle).
 
 The Dragino LoRa shield is shipped with an external antenna. This antenna was used in the first field test, but upgraded in the second field test with these stronger antennae:  
 *    [Linx HDP Series Antenna](https://github.com/dailybicycle/diy_intranet/blob/master/images/ant-8_9-hdp-ccc-1316698.pdf)
 *    [Linx OC Series Antenna](https://github.com/dailybicycle/diy_intranet/blob/master/images/ant-916-oc-lg-ccc-1659418.pdf)
 
-**Bicycle Setup**
 
-**LED Hardware**
+**Alert System**
 
-The leds used are the [Adafruit Flora Neopixels](https://www.adafruit.com/product/1260).
+The alert system uses [Adafruit Flora Neopixels](https://www.adafruit.com/product/1260).
 
 ***
 
