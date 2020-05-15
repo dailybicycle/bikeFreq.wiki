@@ -1,6 +1,6 @@
 Welcome to the diy_intranet wiki!
 
-This wiki contains documentation for the diy_intranet project. Each page will lead you to documentation describing various components of the process, including:
+This wiki contains documentation for **DIY_Intranet**. Each page provides documentation describing various facets of the process and implementation, including:
 
 *    Project Scope
 *    Field Testing
