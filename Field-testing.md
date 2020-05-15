@@ -6,3 +6,5 @@ Field Test 1 Google Map
 * GIFs of LED flashing during field testing
 
 ![Mobile_bike_setup](https://user-images.githubusercontent.com/13347950/82005451-69c15d80-9633-11ea-948a-9f47b16d7347.jpeg)
+
+![Mobile_bike_setup](https://github.com/dailybicycle/diy_intranet/blob/master/images/Mobile_bike_setup.jpeg)
