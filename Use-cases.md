@@ -35,4 +35,4 @@ A LoRa module's small form factor and low energy usage means that a network node
 
 This system could be mounted on local transit systems, such as above-ground trains and buses. The LoRa module could transmit information within a radius determined by the travel of a train or bus through the city. 
 
-Transit nodes could be shared by many people, or individuals could plant devices to create a custom urban feed.
+Transit nodes could be shared by many people, or individuals could plant their own devices to create a custom urban feed.
