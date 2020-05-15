@@ -5,4 +5,4 @@ Field Test 1 Google Map
 
 * GIFs of LED flashing during field testing
 
-[<img src="https://github.com/dailybicycle/diy_intranet/blob/master/images/Mobile_bike_setup.jpeg">]
+[<img src="https://github.com/dailybicycle/diy_intranet/blob/master/images/Mobile_bike_setup.jpeg">](hello)
