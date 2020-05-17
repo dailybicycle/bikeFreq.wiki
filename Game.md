@@ -16,5 +16,5 @@ To play this game, you need 1 or more players, each capable of sending and recei
 
 * The goal of the game is to find other players, using your RSSI led indicator to gauge how far you are from another player(s). A green-lit led indicates that you are close enough to another player(s) for you to have found each other.
 
-* This game never has a single winner. There is a minimum of 2 winners, in the case of a 2-player game.
+* This game has a minimum of 2 winners, in the case of a 2-player game. There is never a single winner. 
     * It is possible for one player to "win" the game for another player, by sneaking up on that player within a winning range.
