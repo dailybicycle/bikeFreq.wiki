@@ -1,7 +1,7 @@
   
 [[images/bikeFreqWiki_gradientStyle_small.png]]
   * [Home](./Home)
-  * [Project Scope](./Project-Scope)
+  * [Scope](./Scope)
   * [Use cases](./Use-cases)
   * [Hardware and Libraries](./Hardware-and-Libraries)
   * [Field testing](./Field-testing)
