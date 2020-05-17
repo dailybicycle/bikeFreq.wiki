@@ -1,5 +1,4 @@
-## Discovering Uses
-Both the LoRa protocol and mesh networks have a variety of implementations, usually optimized for distribution of information (e.g. sensor data, smart agro, etc.). By focusing on communication via LoRa at the level of the street over an urban scale, ***bikeFreq*** aims to derive an evolving implementation that is spatial, social, and interactive.
+LoRa paired with local networks have a variety of implementations, usually optimized for distribution of information (e.g. sensor data, smart agro, etc.). By focusing on communication via LoRa at the level of the street over an urban scale, ***bikeFreq*** aims to derive an evolving implementation that is spatial, social, and interactive.
 
 To play this game, you need 1 or more players, each capable of sending and receiving signals via LoRa with an RSSI led indicator. This game is designed to be played on bike, but can also be played on foot.
 
