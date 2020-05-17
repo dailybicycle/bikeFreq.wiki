@@ -1,4 +1,4 @@
-##  Field Testing
+# Field Testing
 
 Field testing served to collect information about:
 * Received Signal Strength (RSSI)
