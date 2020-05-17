@@ -3,5 +3,5 @@
 
 **LoRa:** The project makes use of LoRa, a **Lo**ng **Ra**nge, low-power wide-area network protocol, to transmit and receive information over a distance of several city blocks. LoRa transmits messages via specific radio frequency ranges. This project's testing was performed in New York City, using the North American 915Mhz frequency band.
 
-***bikeFreq*** seeks to leverage this frequency band at street level for urban communication and friend-finding.
+***bikeFreq*** leverages this frequency band at street level for urban communication and friend-finding.
 
