@@ -22,17 +22,3 @@ To play this game, you need 1 or more players, each capable of sending and recei
 
 * This game never has a single winner. There is a minimum of 2 winners, in the case of a 2-player game.
     * It is possible for one player to "win" the game for another player, by sneaking up on that player within a winning range.
-
-***
-
-### Emergency Communication
-LoRa can transmit text, albeit at slow speeds and in very small quantities. A local, DIY_intranet would be completely independent of regional internet disruptions, and so could serve as a useful, redundant system for communications during emergency scenarios.
-
-***
-
-### Transit Alerts 
-A LoRa module's small form factor and low energy usage means that a network node could be placed in a remote location with minimal maintenance. Power could be provided via batteries and/or a small solar panel. 
-
-This system could be mounted on local transit systems, such as above-ground trains and buses. The LoRa module could transmit information within a radius determined by the travel of a train or bus through the city. 
-
-Transit nodes could be shared by many people, or individuals could plant their own devices to create a custom urban feed.
