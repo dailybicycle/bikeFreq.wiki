@@ -1,4 +1,4 @@
-![Google Map](/images/FIeldTest1.png)](http://maps.google.com)
+![Google Map](images/FIeldTest1.png)](http://maps.google.com)
 
 ## Discovering Uses
 Both LoRa and mesh networks have a variety of implementations, usually optimized for distribution of information. By focusing on communication via LoRa at the level of the street over an urban scale, DIY_intranet hopes to derive implementations that are spatial, social, and interactive, in addition to also being forms of information distribution.
