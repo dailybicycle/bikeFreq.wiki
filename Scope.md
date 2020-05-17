@@ -2,4 +2,5 @@
 
 ***bikeFreq*** makes use of [LoRa](https://en.wikipedia.org/wiki/LoRa), a **Lo**ng **Ra**nge, low-power, wide-area network protocol, to transmit and receive signals over a distance of several city blocks. With LoRa, bikeFreq leverages the North American 915Mhz frequency band at street level for urban communication and friend-finding.  
   
+  
 [[images/BrowerPark_800px.gif]]
