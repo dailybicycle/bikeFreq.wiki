@@ -2,7 +2,9 @@ LoRa paired with local networks have a variety of implementations, usually optim
 
 The game requires two or more players, each capable of sending and receiving signals via the LoRa protocol with attached LED indicator. During the beta phase, it is also recommended that at least one player have a laptop capable of updating the Arduino scripts, should the need arise.
 
-This game is more fun when played out by bike, but can also be played on foot.
+This game is more fun when played out by bike, but can also be played on foot.  
+
+[[images/Collage_photos_360x480.gif]]
 
 #### Rules
 * To begin the game, establish an urban arena of fixed size, such as:
