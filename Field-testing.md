@@ -6,9 +6,9 @@ Field testing served to collect information about:
 
 ### Field Test 1
 map link here  
-Notes:
+Notes: The first field test was conducted with the antenna shipped on the Dragino LoRa shield.
 
 ### Field Test 2
 map link here  
-Notes:
+Notes: This field test was conducted with the upgraded antennae listed on the [Hardware and Libraries]() page.
 
