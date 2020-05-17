@@ -1,5 +1,3 @@
-# Field Testing
-
 Field testing served to collect information about:
 * Received Signal Strength (RSSI)
 * Antenna efficacy in improving signal consistency and maximum signal travel distance
