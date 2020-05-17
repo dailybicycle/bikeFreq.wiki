@@ -7,7 +7,7 @@ To play this game, you need 1 or more players, each capable of sending and recei
     * A 4x4 city block area
     * An area of the city bounded by perimeter avenues and streets
     * An area of the city bounded by a center and maximum radius
-* Position all the players along the perimeter edge of the arena, as far as possible from each other, with no line of sight between any of the players.
+* Position all the players along the perimeter edge of the arena, as far as possible from each other.
     *  Calibrate everyone's RSSI indicator such that, at this starting position, everyone's rssi indicator led should be             lit red, for a very weak signal, or blue, for no signal received at all. 
     * If the signal strength reads too strong, then all players must recalibrate their RSSI range (see code)
 
