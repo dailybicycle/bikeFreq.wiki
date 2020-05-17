@@ -1,6 +1,4 @@
-
-***
-Field testing served to collect information about:
+Field testing collected information about:
 * Received Signal Strength (RSSI)
 * Antenna efficacy in improving signal consistency and maximum signal travel distance
 * Signal transmission with line of sight available and not available (i.e. obscured by buildings, cars, and other street-level obstacles)
