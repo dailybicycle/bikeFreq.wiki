@@ -1,5 +1,5 @@
 Field testing collected information about:
-* [Received Signal Strength Indication](https://en.wikipedia.org/wiki/Received_signal_strength_indication)
+* Received Signal Strength Indication ([read more])(https://en.wikipedia.org/wiki/Received_signal_strength_indication)
 * Antenna efficacy in improving signal consistency and maximum signal travel distance
 * Signal transmission with line of sight available and not available (i.e. obscured by buildings, cars, and other street-level obstacles)
 * Practicality of carrying a communication module on bike and on foot.
