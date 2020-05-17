@@ -10,5 +10,5 @@ Notes: The first field test was conducted with the antenna shipped on the Dragin
 
 ### Field Test 2
 map link here  
-Notes: This field test was conducted with the upgraded antennae listed on the [Hardware and Libraries]() page.
+Notes: This field test was conducted with the upgraded antennae listed on the [Hardware and Libraries](https://github.com/dailybicycle/bikeFreq/wiki/Hardware-and-Libraries) page.
 
