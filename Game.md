@@ -10,7 +10,7 @@ This game is more fun when played out by bike, but can also be played on foot.
     * An area of the city bounded by perimeter avenues and streets
     * An area of the city bounded by a center and maximum radius
 * Position all the players along the perimeter edge of the arena, as far as possible from each other.
-    *  Calibrate everyone's RSSI indicator such that, at this starting position, everyone's rssi indicator led should be             lit red, for a very weak signal, or blue, for no signal received at all. 
+    *  Calibrate everyone's RSSI indicator such that, at this starting position, everyone's indicator led should be lit red, for a very weak signal, or blue, for no signal received at all. 
     * If the signal strength reads too strong, then all players must recalibrate their RSSI range (see code)
 
 * Upon a pre-determined time, players must "Go" and begin to travel within the arena.
