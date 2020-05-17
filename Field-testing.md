@@ -1,3 +1,5 @@
+
+***
 Field testing served to collect information about:
 * Received Signal Strength (RSSI)
 * Antenna efficacy in improving signal consistency and maximum signal travel distance
@@ -5,12 +7,13 @@ Field testing served to collect information about:
 * Practicality of carrying a communication module on bike and on foot.
 
 ### Field Test 1
- [map link here](https://www.google.com/maps/d/edit?mid=1PFYL7s-wwOkEQLJbg7ZWcY_mJUA1wWLY ) 
+[![FieldTest1Map](images/fieldtest1.png)](https://www.google.com/maps/d/edit?mid=1PFYL7s-wwOkEQLJbg7ZWcY_mJUA1wWLY)
 
 Notes: The first field test was conducted with the antenna shipped on the Dragino LoRa shield.
 
 ### Field Test 2
-[map link here](https://www.google.com/maps/d/edit?mid=1Xm_QaN_zzFe0yyovuPTCchA95dJxG3Uj&ll=40.67463684466831%2C-73.94691994895021&z=17)
+[![FieldTest1Map](https://www.google.com/maps/d/edit?mid=1Xm_QaN_zzFe0yyovuPTCchA95dJxG3Uj&ll=40.67463684466831%2C-73.94691994895021&z=17)
+
 
 Notes: This field test was conducted with the upgraded antennae listed on the [Hardware and Libraries](https://github.com/dailybicycle/bikeFreq/wiki/Hardware-and-Libraries) wiki.
 
