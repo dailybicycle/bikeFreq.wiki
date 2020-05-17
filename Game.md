@@ -10,17 +10,16 @@ This game is more fun when played out by bike, but can also be played on foot.
 * To begin the game, establish an urban arena of fixed size, such as:
     * A 4x4 city block area
     * An area of the city bounded by perimeter avenues and streets
-    * An area of the city bounded by a center and maximum radius
+    * An area of the city bounded by a center and maximum radius. 
+
 * Position all the players along the perimeter edge of the arena, as far as possible from each other.
-    *  Calibrate everyone's RSSI[^1] indicator such that, at this starting position, everyone's indicator led should be lit red, for a very weak signal, or blue, for no signal received at all. 
-    * If the signal strength reads too strong, then all players must recalibrate their RSSI range (see code)
+    *  Calibrate everyone's [RSSI](https://en.wikipedia.org/wiki/Received_signal_strength_indication) LED indicator such that, at this starting position, each indicator led should be lit red, for a very weak signal, or blue, for no signal received at all.
+        * If the indicator shows as green, indicating too strong of a signal, then all players must recalibrate their RSSI range (see comments in code).
 
-* Upon a pre-determined time, players must "Go" and begin to travel within the arena.
-    * Players **must** travel towards the interior of the arena at start time. Traveling along the edge of the arena is not permitted until after a grace-period or grace-distance, such as 10 minutes or 2 blocks, respectively.
+* After a pre-determined period of time, players must "Go" and begin to travel within the arena.
+    * Players **must** travel towards the interior of the arena at start time. Traveling along the edge of the arena is not permitted until after an agreed-upon grace period or grace distance, such as 10 minutes or 2 blocks, respectively.
 
-* The goal of the game is to find other players, using your RSSI led indicator to gauge how far you are from another player(s). A green-lit led indicates that you are close enough to another player(s) for you to have found each other.
+* The goal of the game is to find other players, using your RSSI LED indicator to gauge how far you are from another player. A green-lit led indicates that you are close enough to another player for you to have found each other. Stay stealthy and keep your eyes open!
 
 * This game has a minimum of 2 winners, in the case of a 2-player game. There is never a single winner. 
     * It is possible for one player to "win" the game for another player, by sneaking up on that player within a winning range.
-
-[^1]: [Received signal strength indication](https://en.wikipedia.org/wiki/Received_signal_strength_indication)
