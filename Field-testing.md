@@ -7,7 +7,5 @@ Field testing served to collect information about:
 ### Field Test 1
 
 
-
-
 ### Field Test 2
 
