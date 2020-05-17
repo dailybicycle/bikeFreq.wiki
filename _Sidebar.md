@@ -1,5 +1,5 @@
   
-![](images/bikeFreqWiki_gradientStyle_small.png)
+[[images/bikeFreqWiki_gradientStyle_small.png]]
   * [Home](./Home)
   * [Project Scope](./Project-Scope)
   * [Use cases](./Use-cases)
