@@ -1,6 +1,8 @@
 LoRa paired with local networks have a variety of implementations, usually optimized for distribution of information (e.g. sensor data, smart agro, etc.). By focusing on communication via LoRa at the level of the street over an urban scale, ***bikeFreq*** aims to derive an evolving implementation that is spatial, social, and interactive.
 
-To play this game, you need 1 or more players, each capable of sending and receiving signals via LoRa with an RSSI led indicator. This game is designed to be played on bike, but can also be played on foot.
+The game requires two or more players, each capable of sending and receiving signals via the LoRa protocol with attached LED indicator. During the beta phase, it is also recommended that at least one player have a laptop capable of updating the Arduino scripts, should the need arise.
+
+This game is more fun when played out by bike, but can also be played on foot.
 
 #### Rules
 * To begin the game, establish an urban arena of fixed size, such as:
