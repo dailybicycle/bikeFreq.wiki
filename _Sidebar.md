@@ -2,7 +2,7 @@
 [[images/bikeFreqWiki_gradientStyle_small.png]]
   * [Home](./Home)
   * [Scope](./Scope)
-  * [Use cases](./Use-cases)
+  * [Game](./Game)
   * [Hardware and Libraries](./Hardware-and-Libraries)
   * [Field testing](./Field-testing)
   * [Ongoing Improvements](./Ongoing-Improvements)
