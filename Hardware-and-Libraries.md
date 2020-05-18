@@ -24,9 +24,10 @@ The RSSI indication system uses [Adafruit Flora Neopixels](https://www.adafruit.
 These programmable LEDS were were left over from a previous project by [helmuthrosales](https://github.com/helmuthrosales).
 
 # Libraries
-https://github.com/dailybicycle/bikeFreq/tree/master/code
+The [code](https://github.com/dailybicycle/bikeFreq/tree/master/code) employed was built heavily off of pre-existing open source libraries.
+
 ### Radio Library
-The [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) was used to configure the LoRa shields as servers and clients, allowing each module to communicate to one another.
+The [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) was used to configure the LoRa shields as either a server or a client, allowing each module to communicate to one another. In principle, all nodes could be deployed as a single type with a uniform code structure, however [this has not been investigated fully](./Future_Goals).
 
 ### LED Library
 The [Adafruit Neopixel Library](https://github.com/adafruit/Adafruit_NeoPixel) was used to configure the LED alert system.
