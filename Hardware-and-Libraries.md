@@ -4,7 +4,6 @@ The spirit of DIY was integral to the development of this project and as such th
 This project utilizes a hardware module composed of a [Dragino LoRa Shield](https://wiki.dragino.com/index.php?title=Lora_Shield) operating on an [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3).
 
 <img src="images/Dragino_LoRa.png" width="300"/>
-
 *Dragino LoRa Shield* 
 
 https://github.com/dailybicycle/bikeFreq/tree/master/code
