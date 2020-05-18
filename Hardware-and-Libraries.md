@@ -8,7 +8,7 @@ This project utilizes a hardware module composed of a [Dragino LoRa Shield](http
 
                          
 
-[[images/Dragino_LoRa.png]]| [images/Arduino_Uno.png]
+[[images/Dragino_LoRa.png]]| [[images/Arduino_Uno.png]]
 :-------------------------:|:-------------------------:
 *Dragino LoRa Shield*  |  *Arduino Uno*
 
