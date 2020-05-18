@@ -12,7 +12,7 @@ Field testing collected information about:
 * Principally line of sight tests were performed along a straight avenue with antennas position ~1 meter off the ground.
 * Connection was present but inconsistent and the signal was lost altogether repeatedly. Only after a period of stabilization (~10-30 seconds) did the communication signal reconnect.  
 
-<img src="images/Mobile_bike_setup.jpeg" width="500">
+[[images/Mobile_bike_setup.jpeg]]
 
 ### Field Test 2
 [![FieldTest2Map](images/fieldtest2.png)](https://www.google.com/maps/d/edit?mid=1Xm_QaN_zzFe0yyovuPTCchA95dJxG3Uj&ll=40.67463684466831%2C-73.94691994895021&z=17)
