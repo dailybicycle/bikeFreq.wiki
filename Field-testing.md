@@ -7,10 +7,10 @@ Field testing collected information about:
 ### Field Test 1
 [![FieldTest1Map](images/fieldtest1.png)](https://www.google.com/maps/d/edit?mid=1PFYL7s-wwOkEQLJbg7ZWcY_mJUA1wWLY)
 
-Notes: The first field test was conducted with the antenna shipped on the Dragino LoRa shield.
+Notes: The first field test was conducted with the stock antenna shipped on the Dragino LoRa shield.
 
 ### Field Test 2
 [![FieldTest2Map](images/fieldtest2.png)](https://www.google.com/maps/d/edit?mid=1Xm_QaN_zzFe0yyovuPTCchA95dJxG3Uj&ll=40.67463684466831%2C-73.94691994895021&z=17)
 
-Notes: This field test was conducted with the upgraded antennae listed on the [Hardware and Libraries](https://github.com/dailybicycle/bikeFreq/wiki/Hardware-and-Libraries) wiki.
+Notes: This field test was conducted with the upgraded antennae and antenna mount listed at [Hardware and Libraries](https://github.com/dailybicycle/bikeFreq/wiki/Hardware-and-Libraries).
 
