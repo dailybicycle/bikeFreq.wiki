@@ -14,6 +14,8 @@ The stock antennas shipped with the Dragino LoRa shields yielded poor consistenc
 *    [Linx HDP Series Antenna](https://www.mouser.com/datasheet/2/238/ant-8_9-hdp-ccc-1316698.pdf)
 *    [Linx OC Series Antenna](https://www.mouser.com/datasheet/2/238/ant-916-oc-lg-ccc-1659418.pdf)
 
+<img src="images/Aftermarket_antennas.jpeg" width="300"/>
+
 These antennas were ordered and shipped from [Mouser](https://www.mouser.com) from their warehouse in [Mansfield, TX](https://goo.gl/maps/FEZLRYhVjkHyk1b36).
 
 ### Proximity indication
