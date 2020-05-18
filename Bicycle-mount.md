@@ -2,4 +2,6 @@ The mobile electronics module was mounted to a bicycle handlebar. The vertical m
 
 <img src="images/Bike_antenna_motion1.jpeg" width="600"> 
 
-The mount itself was assembled from  
+The mount itself was assembled from
+
+[[images/Antenna_mount.jpeg]]
