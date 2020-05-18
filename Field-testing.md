@@ -4,6 +4,8 @@ Field testing collected information about:
 * Signal transmission with line of sight available and not available (i.e. obscured by buildings, cars, and other street-level obstacles)
 * Practicality of carrying a communication module on bike and on foot.
 
+(click maps below to access interactive maps)
+
 ### Field Test 1
 [![FieldTest1Map](images/fieldtest1.png)](https://www.google.com/maps/d/viewer?mid=1PFYL7s-wwOkEQLJbg7ZWcY_mJUA1wWLY&ll=40.674856611632066%2C-73.93695324417854&z=17)
 
