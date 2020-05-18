@@ -5,7 +5,7 @@
   * [Game](./Game)
   * [Materials](./Materials)
     * [Electronics](./Electronics)
-    * [Bicycle-mount](./Bicycle-mount)
+    * [Bicycle mount](./Bicycle-mount)
   * [Field testing](./Field-testing)
   * [Future goals](./Future-goals)
 
