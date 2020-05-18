@@ -1,5 +1,5 @@
 ### Primary Module
-This project utilizes a hardware module composed of a [Dragino LoRa Shield](https://www.dragino.com/products/module/item/102-lora-shield.html) operating on an [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3), mounted on a [bicycle](https://en.wikipedia.org/wiki/Bicycle).
+This project utilizes a hardware module composed of a [Dragino LoRa Shield](https://www.dragino.com/products/module/item/102-lora-shield.html) [[operating on an [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3).
 
 ### Antenna
 The LoRa shield is equipped with omnidirectional external antenna:
