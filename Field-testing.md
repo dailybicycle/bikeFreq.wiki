@@ -5,7 +5,7 @@ Field testing collected information about:
 * Practicality of carrying a communication module on bike and on foot.
 
 ### Field Test 1
-[[images/fieldtest1.png]]
+[![FieldTest1Map](images/fieldtest1.png)](https://www.google.com/maps/d/viewer?mid=1PFYL7s-wwOkEQLJbg7ZWcY_mJUA1wWLY&ll=40.674856611632066%2C-73.93695324417854&z=17)
 
 Notes: The first field test was conducted with the stock antenna shipped on the Dragino LoRa shield.
 
