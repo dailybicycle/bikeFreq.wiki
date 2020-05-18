@@ -19,6 +19,10 @@ Field testing collected information about:
 ### Field Test 2
 [![FieldTest2Map](images/fieldtest2.png)](https://www.google.com/maps/d/edit?mid=1Xm_QaN_zzFe0yyovuPTCchA95dJxG3Uj&ll=40.67463684466831%2C-73.94691994895021&z=17)
 
+[[images/Bike_antenna1.jpeg]]
+
+*Improved bicycle mount and LED proximity indication setup*
+
 **Notes:**
 * Conducted with the upgraded antennae and antenna mount listed at [Hardware and Libraries](https://github.com/dailybicycle/bikeFreq/wiki/Hardware-and-Libraries).
 * Principally conducted in and around a public park surrounded by dense urban structures.
