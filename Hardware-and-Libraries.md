@@ -1,6 +1,14 @@
 The spirit of DIY was integral to the development of this project and as such the materials employed, both physical and digital, were sourced from diverse spectrum of origins.
 
-#### Primary Module
+### Quick links
+##### Primary Module
+##### Antennas
+##### Proximity indication
+##### Libraries
+##### Bicycle mount
+
+
+### Primary Module
 This project utilizes a hardware module composed of a [Dragino LoRa Shield](https://wiki.dragino.com/index.php?title=Lora_Shield) operating on an [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3).  
 
 <img src="images/Dragino_LoRa.png" width="300"/>|<img src="images/Arduino_Uno.png" width="300"/>
@@ -23,7 +31,7 @@ The RSSI indication system uses [Adafruit Flora Neopixels](https://www.adafruit.
 
 These programmable LEDS were were left over from a previous project by [helmuthrosales](https://github.com/helmuthrosales).
 
-#### Libraries
+### Libraries
 The [code](https://github.com/dailybicycle/bikeFreq/tree/master/code) employed was built heavily off of pre-existing open source libraries.
 
 #### Radio Library
