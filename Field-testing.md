@@ -11,6 +11,7 @@ Field testing collected information about:
 
 **Notes:**
 * Conducted with the stock antenna shipped on the Dragino LoRa shield.
+* Cloudy, overcast weather.
 * Principally line of sight tests were performed along a straight avenue with antennas position ~1 meter off the ground.
 * Connection was present but inconsistent and the signal was lost altogether repeatedly. Only after a period of stabilization (~10-30 seconds) did the communication signal reconnect.  
 
@@ -26,6 +27,7 @@ Field testing collected information about:
 
 **Notes:**
 * Conducted with the upgraded antennae and antenna mount listed at [Hardware and Libraries](https://github.com/dailybicycle/bikeFreq/wiki/Hardware-and-Libraries).
+* Bright, sunny spring weather.
 * Principally conducted in and around a public park surrounded by dense urban structures.
 * Presented much more consistency in the connection, despite a slightly shorter radius of range. Too many conclusions from the shorter range should not be drawn given clear differences in terrain from FT1.
 
