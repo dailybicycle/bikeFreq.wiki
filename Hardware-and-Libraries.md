@@ -1,6 +1,6 @@
 The spirit of DIY was integral to the development of this project and as such the materials employed, both physical and digital, were sourced from diverse spectrum of origins.
 
-### Primary Module
+#### Primary Module
 This project utilizes a hardware module composed of a [Dragino LoRa Shield](https://wiki.dragino.com/index.php?title=Lora_Shield) operating on an [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3).  
 
 <img src="images/Dragino_LoRa.png" width="300"/>|<img src="images/Arduino_Uno.png" width="300"/>
@@ -23,13 +23,13 @@ The RSSI indication system uses [Adafruit Flora Neopixels](https://www.adafruit.
 
 These programmable LEDS were were left over from a previous project by [helmuthrosales](https://github.com/helmuthrosales).
 
-# Libraries
+#### Libraries
 The [code](https://github.com/dailybicycle/bikeFreq/tree/master/code) employed was built heavily off of pre-existing open source libraries.
 
-### Radio Library
+##### Radio Library
 The [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) was used to configure the LoRa shields as either a server or a client, allowing each module to communicate to one another. In principle, all nodes could be deployed as a single type with a uniform code structure, however [this has not yet been investigated fully](./Future-Goals).
 
 This library was developed by [AirSpayce](http://www.airspayce.com) from [Currumbin Waters, QLD, Australia](https://goo.gl/maps/RDdggDg1Ax92sJk37).
 
-### LED Library
+#### LED Library
 The [Adafruit Neopixel Library](https://github.com/adafruit/Adafruit_NeoPixel) was used to configure the LED proximity indication system.
