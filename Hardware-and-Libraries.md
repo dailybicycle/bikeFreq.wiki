@@ -7,16 +7,19 @@ This project utilizes a hardware module composed of a [Dragino LoRa Shield](http
 :-------------------------:|:-------------------------:
 *Dragino LoRa Shield*  |  *Arduino Uno*
 
-These materials were loaned by [Austin Wade Smith](https://www.are.na/austin-wade-smith) and retrieved by bicycle from a nearby neighborhood in Brooklyn, NY, where at a prearranged time they were left in mailbox in box labeled "LORA". 
-
+These materials were loaned by [Austin Wade Smith](https://www.are.na/austin-wade-smith) and retrieved by bicycle from a nearby neighborhood in Brooklyn, NY, where at a prearranged time they were left in mailbox in box labeled "LORA".  
 
 ### Antennas
-The stock antenna shipped with the Dragino LoRa shield is equipped with omnidirectional external antenna:
+The stock antennas shipped with the Dragino LoRa shields yielded poor consistency of connection and were upgraded to two models of omnidirectional external antennas:
 *    [Linx HDP Series Antenna](https://www.mouser.com/datasheet/2/238/ant-8_9-hdp-ccc-1316698.pdf)
 *    [Linx OC Series Antenna](https://www.mouser.com/datasheet/2/238/ant-916-oc-lg-ccc-1659418.pdf)
 
+These antennas were ordered and shipped from [Mouser](https://www.mouser.com) from their warehouse in [Mansfield, TX](https://goo.gl/maps/FEZLRYhVjkHyk1b36).
+
 ### Proximity indication
-The alert system uses [Adafruit Flora Neopixels](https://www.adafruit.com/product/1260).
+The RSSI indication system uses [Adafruit Flora Neopixels](https://www.adafruit.com/product/1260) which allow a spectrum of proximity indication.
+
+These programmable LEDS were were left over from a previous project by ![https://github.com/helmuthrosales]
 
 # Libraries
 https://github.com/dailybicycle/bikeFreq/tree/master/code
