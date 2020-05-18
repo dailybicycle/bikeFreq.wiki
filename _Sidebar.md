@@ -3,7 +3,8 @@
   * [Home](./Home)
   * [Scope](./Scope)
   * [Game](./Game)
-  * [Hardware and Libraries](./Hardware-and-Libraries)
+  * [Materials](./Materials)
+    * [Electronics](./Electronics)
   * [Field testing](./Field-testing)
   * [Future goals](./Future-goals)
 
