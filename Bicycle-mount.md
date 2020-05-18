@@ -13,3 +13,5 @@ The mount itself was assembled from repurposed supplies acquired from multiple s
 5. Cateye battery powered bicycle light, for safety
 6. Velcro w/ adhesive backing left over from textile project
 7. [Linx HDP Series Antenna](./Electronics/#Antennas)
+
+[[images/RSSI_LED.jpeg]]
