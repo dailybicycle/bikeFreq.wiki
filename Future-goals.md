@@ -1,7 +1,8 @@
 Ongoing improvements would work to expand the number of players and the range within which they can play. These improvements may include:
 
 * #### Achieving a mesh network
-    * Achieving a mesh network via LoRa would allow for diverse multiplayer capabilities across wider geographic spans.[[images/Mesh_diagram.png]]
+    * Achieving a mesh network via LoRa would allow for diverse multiplayer capabilities across wider geographic spans.
+<img src="images/Mesh_diagram.png" width="640"/>
 
 * #### Steadier RSSI Signal 
     * RSSI is not very stable, particularly at close range. Possible solutions include taking many more readings and averaging the RSSI over small timespans (e.g. every 500 milliseconds).
