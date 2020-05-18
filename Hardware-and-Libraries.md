@@ -5,7 +5,8 @@ This project utilizes a hardware module composed of a [Dragino LoRa Shield](http
 
 <img src="images/Dragino_LoRa.png" width="300"/> <img src="images/Arduino_Uno.png" width="300"/>
 
-*Arduino Uno*  
+
+*Dragino LoRa Shield*                        *Arduino Uno*  
 
 https://github.com/dailybicycle/bikeFreq/tree/master/code
 
