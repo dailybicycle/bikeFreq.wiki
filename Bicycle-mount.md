@@ -8,7 +8,7 @@ The mount itself was assembled from repurposed supplies acquired from multiple s
 
 1. Bicycle mirror ball-and-socket handlebar clamp
 2. Bicycle light & dynamo mounts
-3. Repurposed telescoping broom handle, purchased from MUJI, ca. 2015
+3. Repurposed telescoping broom handle, purchased from MUJI ca. 2015, broken ca. 2016
 4. Office cable wrangling wrap
 5. Cateye battery powered bicycle light, for safety
 6. Velcro w/ adhesive backing left over from textile project
