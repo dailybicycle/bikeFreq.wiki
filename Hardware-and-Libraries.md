@@ -19,7 +19,7 @@ These antennas were ordered and shipped from [Mouser](https://www.mouser.com) fr
 ### Proximity indication
 The RSSI indication system uses [Adafruit Flora Neopixels](https://www.adafruit.com/product/1260) which allow a spectrum of proximity indication.
 
-These programmable LEDS were were left over from a previous project by ![https://github.com/helmuthrosales]
+These programmable LEDS were were left over from a previous project by [helmuthrosales](https://github.com/helmuthrosales).
 
 # Libraries
 https://github.com/dailybicycle/bikeFreq/tree/master/code
