@@ -26,7 +26,7 @@ These programmable LEDS were were left over from a previous project by [helmuthr
 #### Libraries
 The [code](https://github.com/dailybicycle/bikeFreq/tree/master/code) employed was built heavily off of pre-existing open source libraries.
 
-##### Radio Library
+#### Radio Library
 The [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) was used to configure the LoRa shields as either a server or a client, allowing each module to communicate to one another. In principle, all nodes could be deployed as a single type with a uniform code structure, however [this has not yet been investigated fully](./Future-Goals).
 
 This library was developed by [AirSpayce](http://www.airspayce.com) from [Currumbin Waters, QLD, Australia](https://goo.gl/maps/RDdggDg1Ax92sJk37).
