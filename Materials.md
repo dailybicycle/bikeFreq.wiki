@@ -5,3 +5,4 @@ The spirit of DIY was integral to the development of this project and as such th
       * [Hard goods](./Electronics/#Primary-Module)
       * [Libraries](./Electronics/#Libraries)
       * [Antennas](./Electronics/#Antennas)
+    * [Bicycle mount](./Bicycle-mount)
