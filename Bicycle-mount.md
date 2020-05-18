@@ -6,10 +6,10 @@ The mount itself was assembled from repurposed supplies acquired from multiple s
 
 [[images/Antenna_mount.jpeg]]
 
-* Office cable wrangling wrap
-* Cateye battery powered bicycle light, for safety
-* Velcro w/ adhesive backing left over from textile project
-* [Linx HDP Series Antenna](./Electronics/#Antennas)
-* Bicycle mirror ball-and-socket handlebar clamp 
-* Bicycle light & dynamo mounts
-* Repurposed telescoping broom handle, purchased from MUJI, ca. 2015
+1. Bicycle mirror ball-and-socket handlebar clamp
+2. Bicycle light & dynamo mounts
+3. Repurposed telescoping broom handle, purchased from MUJI, ca. 2015
+4. Office cable wrangling wrap
+5. Cateye battery powered bicycle light, for safety
+6. Velcro w/ adhesive backing left over from textile project
+7. [Linx HDP Series Antenna](./Electronics/#Antennas)
