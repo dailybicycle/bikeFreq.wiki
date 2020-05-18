@@ -3,12 +3,11 @@ This project utilizes a hardware module composed of a [Dragino LoRa Shield](http
 
 ### Antenna
 The LoRa shield is equipped with omnidirectional external antenna:
-*    [[https://github.com/dailybicycle/diy_intranet/blob/master/images/ant-8_9-hdp-ccc-1316698.pdf]]
-*    [Linx OC Series Antenna](https://github.com/dailybicycle/diy_intranet/blob/master/images/ant-916-oc-lg-ccc-1659418.pdf)
+*    [Linx HDP Series Antenna](https://www.mouser.com/datasheet/2/238/ant-8_9-hdp-ccc-1316698.pdf)
+*    [Linx OC Series Antenna](https://www.mouser.com/datasheet/2/238/ant-916-oc-lg-ccc-1659418.pdf)
 
 ### Proximity indication
 The alert system uses [Adafruit Flora Neopixels](https://www.adafruit.com/product/1260).
-
 
 # Libraries
 ### Radio Library
