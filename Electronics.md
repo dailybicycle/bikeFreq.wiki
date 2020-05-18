@@ -1,5 +1,3 @@
-The spirit of DIY was integral to the development of this project and as such the materials employed, both physical and digital, were sourced from diverse spectrum of origins.
-
 ### Primary Module
 This project utilizes a hardware module composed of a [Dragino LoRa Shield](https://wiki.dragino.com/index.php?title=Lora_Shield) operating on an [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3).  
 
